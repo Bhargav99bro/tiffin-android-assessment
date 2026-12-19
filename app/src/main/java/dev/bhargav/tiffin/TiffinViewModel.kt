@@ -95,13 +95,19 @@ class TiffinViewModel(app: Application, private val saved: SavedStateHandle) : A
         if (_paid.value || _busy.value || route.value != "paywall") return
         val confirmedAt = System.currentTimeMillis()
         val shownAt = offerAt.value.takeIf { it != 0L } ?: confirmedAt
+        // If the displayed renewal minute went stale, show the new terms before accepting.
+        if (PlanRules.renewalLabel(shownAt) != PlanRules.renewalLabel(confirmedAt)) {
+            saved["offerAt"] = confirmedAt
+            _notice.value = "The renewal time changed while this screen was open. Review the updated date and tap again."
+            return
+        }
         _busy.value = true
         _notice.value = null
         viewModelScope.launch {
             try {
                 val stored = withContext(Dispatchers.IO) {
                     prefs.edit().putLong("trialAt", confirmedAt)
-                        .putLong("demoRenewalAt", PlanRules.renewalAt(shownAt)).commit()
+                        .putLong("demoRenewalAt", PlanRules.renewalAt(confirmedAt)).commit()
                 }
                 if (!stored) {
                     _notice.value = "Could not save the demo subscription. Please try again."
