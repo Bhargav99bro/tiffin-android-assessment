@@ -1,0 +1,218 @@
+[
+  {
+    "id": "janaki",
+    "name": "Janaki’s Kitchen",
+    "area": "Indiranagar",
+    "cuisine": "Karnataka",
+    "price": 109,
+    "vegetarian": true,
+    "rating": 4.8,
+    "menu": [
+      "Bisi bele bath with boondi",
+      "Ragi mudde with bassaru",
+      "Akki rotti and chutney",
+      "Lemon rice with beans palya",
+      "Sambar rice and cabbage palya",
+      "Vangi bath with curd",
+      "Tomato bath and kosambari"
+    ]
+  },
+  {
+    "id": "amma",
+    "name": "Amma’s Tiffin Box",
+    "area": "Jayanagar",
+    "cuisine": "Tamil",
+    "price": 119,
+    "vegetarian": true,
+    "rating": 4.7,
+    "menu": [
+      "Pongal and coconut chutney",
+      "Vegetable sambar rice",
+      "Curd rice and beetroot poriyal",
+      "Kuzhambu rice with appalam",
+      "Lemon sevai and vegetable kurma",
+      "Kootu with steamed rice",
+      "Tamarind rice and sundal"
+    ]
+  },
+  {
+    "id": "mangalore",
+    "name": "Coast & Coconut",
+    "area": "Koramangala",
+    "cuisine": "Mangalorean",
+    "price": 149,
+    "vegetarian": false,
+    "rating": 4.9,
+    "menu": [
+      "Neer dosa and chicken sukka",
+      "Coconut rice and fish curry",
+      "Kori rotti",
+      "Pathrode and vegetable saaru",
+      "Chicken gassi and rice",
+      "Fish fry and boiled rice",
+      "Vegetable stew and neer dosa"
+    ]
+  },
+  {
+    "id": "good",
+    "name": "Good Ghar Kitchen",
+    "area": "HSR Layout",
+    "cuisine": "North Indian",
+    "price": 129,
+    "vegetarian": true,
+    "rating": 4.5,
+    "menu": [
+      "Rajma chawal",
+      "Moong dal and bhindi",
+      "Paneer bhurji and roti",
+      "Kadhi chawal",
+      "Aloo gobi and chapati",
+      "Chole and jeera rice",
+      "Palak dal and rice"
+    ]
+  },
+  {
+    "id": "pepper",
+    "name": "Pepper & Curry Leaf",
+    "area": "BTM Layout",
+    "cuisine": "Andhra",
+    "price": 139,
+    "vegetarian": false,
+    "rating": 4.6,
+    "menu": [
+      "Gongura chicken and rice",
+      "Tomato pappu",
+      "Andhra egg curry",
+      "Peanut rice and potato fry",
+      "Pepper chicken and rice",
+      "Pulihora and curd",
+      "Dal, greens and rice"
+    ]
+  },
+  {
+    "id": "mint",
+    "name": "Mint & Mustard",
+    "area": "Domlur",
+    "cuisine": "Bengali",
+    "price": 139,
+    "vegetarian": false,
+    "rating": 4.7,
+    "menu": [
+      "Mustard fish and rice",
+      "Cholar dal and luchi",
+      "Aloo posto and rice",
+      "Egg curry and rice",
+      "Begun bhaja with dal",
+      "Fish jhol and rice",
+      "Khichuri and tomato chutney"
+    ]
+  },
+  {
+    "id": "lotus",
+    "name": "Lotus Lunch Corner",
+    "area": "Basavanagudi",
+    "cuisine": "Udupi",
+    "price": 99,
+    "vegetarian": true,
+    "rating": 4.4,
+    "menu": [
+      "Saaru rice and squash palya",
+      "Avarekalu upma",
+      "Gojju avalakki",
+      "Majjige huli and rice",
+      "Carrot kosambari and sambar",
+      "Mixed vegetable huli",
+      "Beans palya and rasam rice"
+    ]
+  },
+  {
+    "id": "thepla",
+    "name": "The Daily Thepla",
+    "area": "Malleshwaram",
+    "cuisine": "Gujarati",
+    "price": 125,
+    "vegetarian": true,
+    "rating": 4.6,
+    "menu": [
+      "Methi thepla and aloo",
+      "Gujarati kadhi khichdi",
+      "Sev tameta and roti",
+      "Handvo and yogurt",
+      "Undhiyu with rotli",
+      "Dal dhokli",
+      "Bajra rotla and baingan"
+    ]
+  },
+  {
+    "id": "spoon",
+    "name": "Brass Spoon Lunches",
+    "area": "JP Nagar",
+    "cuisine": "Punjabi",
+    "price": 159,
+    "vegetarian": false,
+    "rating": 4.8,
+    "menu": [
+      "Chicken curry and rice",
+      "Dal makhani and roti",
+      "Matar paneer and roti",
+      "Chana masala and rice",
+      "Saag and makki roti",
+      "Egg bhurji and paratha",
+      "Chicken tikka and rice"
+    ]
+  },
+  {
+    "id": "homes",
+    "name": "Home on a Plate",
+    "area": "Whitefield",
+    "cuisine": "Maharashtrian",
+    "price": 115,
+    "vegetarian": true,
+    "rating": 4.3,
+    "menu": [
+      "Varan bhaat",
+      "Matki usal and bhakri",
+      "Bharli vangi and poli",
+      "Kanda poha and curd",
+      "Pithla bhakri",
+      "Masale bhaat",
+      "Usal and steamed rice"
+    ]
+  },
+  {
+    "id": "curry",
+    "name": "Curry House Next Door",
+    "area": "Kalyan Nagar",
+    "cuisine": "Kerala",
+    "price": 149,
+    "vegetarian": false,
+    "rating": 4.7,
+    "menu": [
+      "Choru and thoran",
+      "Egg roast and appam",
+      "Fish molee and rice",
+      "Avial and red rice",
+      "Chicken stew and appam",
+      "Vegetable ishtu and puttu",
+      "Fish curry and tapioca"
+    ]
+  },
+  {
+    "id": "bowl",
+    "name": "The Green Bowl",
+    "area": "Yelahanka",
+    "cuisine": "Millet meals",
+    "price": 129,
+    "vegetarian": true,
+    "rating": 4.5,
+    "menu": [
+      "Millet pongal",
+      "Foxtail lemon rice",
+      "Kodo millet khichdi",
+      "Ragi dosa and sambar",
+      "Barnyard curd millet",
+      "Little millet pulao",
+      "Jowar roti and dal"
+    ]
+  }
+]
