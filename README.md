@@ -84,3 +84,7 @@ The failure I’d watch for first is an upgrade that loses the paid marker and s
 At 11 p.m. I’d stop the staged Play rollout, reproduce the issue on the released build, and ship the last good code with a higher version code. I’d verify the replacement reads existing paid state; users should never have to clear their data. A real billing launch also needs a safe feature flag for disabling new checkout without revoking existing access.
 
 Next: (1) extend device coverage for launch/resume and entitlement persistence; (2) add privacy-safe crash and entitlement monitoring; (3) implement Play Billing, verified entitlements, restore and cancellation before accepting real payments.
+
+## AI workflow
+
+The candidate’s AI-use notes accompany the submission separately.
